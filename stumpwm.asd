@@ -66,8 +66,7 @@
                (:file "replace-class")
                ;; keep this last so it always gets recompiled if
                ;; anything changes
-               (:file "version")
-               (:file "poweroff"))
+               (:file "version"))
   :in-order-to ((test-op (test-op "stumpwm/tests"))))
 
 (defsystem "stumpwm/build"
