@@ -17,8 +17,7 @@
                #:clx
                #:sb-posix
                #:sb-introspect
-               #:dynamic-mixins-swm
-               #:dbus)
+               #:dynamic-mixins-swm)
   :components ((:file "package")
                (:file "debug")
                (:file "primitives")
